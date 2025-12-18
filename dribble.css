@@ -1,0 +1,816 @@
+body {
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* margin-left: 20px; */
+    /* height: 700vh; */
+}
+.menu{
+    margin-top: 2rem;
+}
+.menu1:hover{
+    content: url(maki--cross.svg);
+}
+
+.container, .container-fluid{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 , 20px;
+    padding-right: 0;
+    padding-left:0;
+}
+.nav-link{
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.blog-div:hover{
+    opacity: 0.9
+}
+/* .hero-section{ */
+    margin-left: 2rem;
+}
+/* .hero-section h1{ */
+    font-size: 0.5rem;
+}
+
+
+.de{
+    padding-left: 3.5rem;
+    color: #8F829A;
+    font-size: 0.8rem;
+}
+.df{
+    color: #8F829A;
+    font-size: 0.8rem;
+}
+
+ .design{
+    padding-left: 20px;
+    font-size: 15px;
+    cursor: pointer;
+ }
+.upgrade{
+    margin-left: 5rem;
+    font-size: 
+    13px;
+    font-weight: bold;
+}
+.dropdown-toggle::after{
+    content: url("iconamoon--arrow-down-2-bold.svg");
+    border: none;
+    vertical-align: middle;
+    margin-left: 0.2em;
+    display: inline-block;
+}
+
+/* .discover h1{ */
+    /* margin-top: 4rem; */
+    font-size: 3rem;
+    font-weight: bold;
+}
+/* .discover p{ */
+    font-size: 1rem;
+    padding-bottom: 2rem;
+}
+.type{
+    display: flex;
+    /* margin-bottom: 2rem; */
+}
+/* .type1, .type2, .type3{ */
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: grey;
+    align-items: center;
+    padding: 3px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* margin-left: 10px; */
+    background-color: white;
+    cursor: pointer;
+}
+.type1 span, .type2 span, .type3 span{
+    font-size: 15px;
+    font-weight: bold;
+}
+/* .type1:hover, .type2:hover, .type3:hover{ */
+    background-color: #FAF8FB;
+}
+
+/* .search1:hover{ */
+    border: 3px solid #FCE6fA;
+    background-color: white;
+}
+.l-s{
+    /* display: flex; */
+   
+}
+.popular{
+    display: flex;
+    margin-left: 20px;
+    gap: 10px;
+    margin-top: 10px;
+    /* display: none; */
+}
+.carousel-item{
+    position: relative;
+}
+
+
+
+.dash{
+    width: 8vw;
+    height: 30px;
+    border: 1px solid rgb(233, 230, 230);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background-color: white;
+    border-radius: 20px;
+    font-size: 12px;
+}
+.dash:hover{
+    background-color: #FAF8FB;   
+}
+.match{
+    width: 80%;
+    height: 4rem;
+    border-radius: 20px;
+    margin-left: 2rem;
+    background-color: #F9F7Fd;
+    margin-top: 2rem;
+    position: relative;
+    display: flex;
+    
+}
+.star{
+    width: 15vw;
+    height: 8vh;
+    border-radius: 20px;
+    border: 1px solid #FAF8FB;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    align-items: center;
+    margin-left: 1rem;
+    margin-top: 0.5rem;
+    position: absolute;
+    cursor: pointer;
+    
+}
+.new{
+    width: 3vw;
+    height: 2.5vh;
+    background-color: #EF0085;
+    border-radius: 15px;
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    margin-left: 190px;
+    margin-bottom:30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+
+}
+.word{
+    margin-left: 300px;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: #493648;
+}
+.btn{
+    margin-right: 1rem;
+    border: none;
+    font-weight: bold;
+}
+.btn:hover{
+    opacity: 0.6;
+}
+.btn1 {
+    width: 15vw;
+    height: 7vh;
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-right: 6rem;
+    text-align: center;
+    text-decoration: none;
+    padding-top: 0.5rem;
+}
+.s-l{
+    margin-right: 2rem;
+}
+
+.mother-div{
+    display: flex;
+}
+.following{
+    display: flex;
+    margin-top: 50px;
+}
+.following1{
+    display: flex;
+    margin-bottom: 100px;
+    gap: 10px;
+    /* max-width: 80%; */
+    font-size: small;
+    overflow-x: scroll;
+    margin-left: 150px;
+    margin-bottom: 100px;
+    
+}
+
+.following1::-webkit-scrollbar{
+ display: none;
+}
+.follow{
+    width: 10vw;
+    height: 10vh;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #dddadf;
+    margin-left: 50px;
+    cursor: pointer;
+    position: relative;
+    margin-top: 10px;
+}
+.popular-dropdown{
+    width: 14vw;
+    height: 20vh;
+    background-color: white;
+    margin-top: 30px;
+    position: absolute;
+    border-radius: 10px;
+    border: 1px solid #EAE9EB;
+    margin-left: 50px;
+    color: black;
+    padding: 10px;
+    cursor: pointer;
+    display: none;
+    top: 5px;
+    z-index: 10;
+    
+}
+.popular-dropdown p:hover{
+    background-color: #F9F9FA;
+}
+.pop:hover .popular-dropdown{
+    display: block;
+}
+.fw{
+    width: 120px;
+    height: 35px;
+    border-radius: 10px;
+    background-color: #e9e9e4;
+    padding-left: 5px;
+    display: flex;
+    align-items: center;
+    
+}
+.discover1{
+    width: 290px;
+    height: 45px;
+    border-radius: 20px;
+    background-color: #eeeeea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-left: 20px;
+    font-weight: bold;
+    margin-top: 1.5rem;
+    
+}
+.discover1:hover{
+    background-color: #d6d6ce;
+}
+.diss{
+    overflow-x: auto;
+    display: flex;
+    gap: 45px;
+    max-width: 40%;
+    margin-left: 5rem;
+}
+.style{
+    font-size: 15px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+.style:hover{
+    opacity: 0.6;
+}
+/* .filter{ */
+    width: 100px;
+    height: 35px;
+    border: 1px solid grey;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 25px;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+.A-hero{
+    list-style-type: none;
+}
+.over{
+    overflow: auto;
+}
+
+.pop{
+    width: 8vw;
+    height: 5vh;
+    border: 1px solid #afafad;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    margin-top: 2rem;
+    margin-left: 10px;
+}
+.popu{
+    width:9vw;
+    height:6vh ;
+    background-color: #F3F3F4;
+    border-radius: 5px;
+    align-items: center;
+    padding-left: 7px;
+    display: flex;
+}
+.image-div{
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    
+}
+.image-div img{
+    width:25% ;
+}
+.blo{
+    width: 10vw;
+    height: 5vh;
+    background-color: black;
+}
+.court{
+    font-weight: bold;
+    margin-top: 4rem;
+}
+
+.ramo span{
+    font-size: 12px;
+}
+.team{
+    position: absolute;
+    margin-left: 5px;
+}
+
+.ramot{
+    display: none;
+}
+.card{
+    width: 20rem;
+}
+.overlay{
+    position: absolute;
+    border-radius:10px;
+    bottom: 0;
+     left: 0;
+    width: 100%;
+    height: 60px;
+     background: linear-gradient(rgba(0,0,0,0.5));
+    opacity: 0;
+    transition: 0.3s ease;
+    color: white;
+    font-size: 16px;
+}
+.card:hover .overlay{
+    opacity: 1;
+}
+.image-animation{
+    margin-top: 5rem;
+}
+.carousel-container{
+    width: 100%;
+    overflow-x: scroll;
+    height: auto;
+}
+.carousel-track{
+    animation: horizontal 20s linear infinite;
+    display: flex;
+    gap: 10px;
+    width: 200%;
+}
+.carousel-track img{
+    width: 20vw;
+    height: 35vh;
+    object-fit: cover;
+    border-radius: 8px;
+}
+@keyframes horizontal {
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-50%);
+    }
+}
+.dribble{
+   cursor: pointer;
+   display: flex;
+   gap: 20px;
+    
+}
+
+.last{
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.img{
+    margin-left: 80px;
+    margin-top: 45px;
+    cursor: pointer;
+}
+.img img{
+    width: 1.3rem;
+    height: 1.5rem;
+}
+.last-div{
+    width: 100%;
+    height: 50px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom:0;
+    top: 50;
+    position: fixed;
+    color: white;
+    
+
+
+/* Search box */
+.search-box {
+    position: relative;
+    max-width: 650px;
+}
+
+#mainInput {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 25px;
+    border: 1px solid #dcdcdc;
+    font-size: 15px;
+}
+
+/* Fake placeholder */
+.fake-placeholder {
+    position: absolute;
+    top: 14px;
+    left: 18px;
+    color: #888;
+    pointer-events: none;
+    transition: .3s;
+}
+
+#mainInput:focus ~ .fake-placeholder{
+    display: none;
+}
+
+#mainInput:blank ~ .fake-placeholder::after{
+    display: block;
+}
+
+.fake-placeholder::after {
+    content: "What type of design are you interested in?";
+}
+
+#designers:checked ~ .search-box .fake-placeholder::after {
+    content: "What type of designer do you need?";
+}
+
+#services:checked ~ .search-box .fake-placeholder::after {
+    content: "What do you need designed?";
+}
+
+.sub {
+    display: none;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px; 
+    flex-wrap: nowrap;
+}
+
+.sub span{
+    font-size: smaller !important;
+    display: flex;
+    flex-wrap: nowrap;  
+}
+
+
+
+#shots:checked ~ .subtexts .shots-sub {
+    display: flex;
+}
+
+#designers:checked ~ .subtexts .designers-sub {
+    display: flex;
+}
+
+#services:checked ~ .subtexts .services-sub {
+    display: flex;
+}
+
+.search-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #13A16A;
+    border: none;
+    cursor: pointer;
+    filter: invert(1);
+}
+
+.small-div{
+    width: 8rem;
+    height: 2rem;
+    background-color: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    position: absolute;
+    margin-left: 56rem;
+    margin-bottom: -10px;
+}
+}
+.card {
+    /* width: 100% !important; Ensures cards take full width of their col, obeying Bootstrap grid */
+}
+.card-full {
+    width: 100%;
+    gap: 0.5rem !important; /* Reduces gap from 3rem to 0.5rem for tighter spacing */
+    margin-left: 1rem !important; /* Reduces left margin from 3rem to 1rem */
+    margin-right: 1rem !important; /* Reduces right margin from 3rem to 1rem */
+    padding-left: 0; /* Removes padding to maximize space */
+    padding-right: 0;
+}
+
+
+.carousel-container{
+                overflow: hidden;
+                position: relative;
+                width: 100%;
+                height: auto;
+            }
+            .carousel-container:hover .carousel-track {
+                animation-play-state: paused;
+            }
+            .carousel-track{
+                display: flex;
+                animation: horizontal 20s linear infinite;
+            }
+            .carousel-track img{
+                width: 20vw;
+                margin-right: 20px;
+                flex-shrink: 0;
+            }
+            @keyframes horizontal {
+                0%{
+                    transform: translateX(0);
+                }
+                100%{
+                    transform: translateX(-50%);
+                }
+            }
+            .exploredrop a:hover{
+                opacity: 0.5 !important;
+                background-color: transparent !important;
+            }
+            .dropdown-link{
+                text-decoration: none;
+                color: black;
+            }
+            .hiredorp a:hover{
+                border-radius: 10px;
+            }
+            .video-container video{
+                position: absolute;
+                width: 100%;
+                height: auto;
+                transition: media 1s linear;
+            }
+            @keyframes media {
+                0%{
+                    transform: translateY(0) scale(1);
+                }
+                100%{
+                    transform: translateY(-20px) scale(1);
+                    opacity: 0;
+                }
+            }
+            .fade-in {
+                opacity: 1;
+                z-index: 2;
+            }
+            .fade-out{
+                opacity: 0;
+                z-index: 1;
+            }
+            input[name="tab"]{
+                display: none;
+            }
+            .tabs{
+                flex-wrap: wrap;
+            }
+            .tabs label{
+                padding: 5px 10px;
+                font-size: smaller;
+                font-weight: bold;
+                border: 1px solid #dcdcdc;
+                cursor: pointer;
+                transition: 0.5s;
+            }
+            #shots:checked~.tabs label[for="shots"],
+             #designers:checked~.tabs label[for="designers"],
+             #services:checked~.tabs label[for="services"]{
+                background-color: white;
+                color: black;
+                border-color: white;
+                filter: invert(1);
+            }
+            .search1{
+                border-radius: 20px;
+                background-color: #dcdcdc;
+                width: auto;
+                display: flex;
+                justify-content: space-between;
+                border: none;
+                max-width: 100%;
+                overflow: hidden;
+            }
+            .search1:hover{
+                background-color: white;
+                outline: 1px solid #ea4c89;
+            }
+            .search1 input{
+                border: none;
+                outline: none;
+                background-color: inherit;
+                box-shadow: none;
+                flex: 1;
+                background-color: transparent;
+                width: 32vw;
+                max-width: 100%;
+                border-radius: 20px;
+            }
+            .search1 input:focus{
+                outline: none;
+                border: none;
+            }
+            .search1 input:hover{
+                background-color: transparent;
+            }
+            .search1 button{
+                background-color: #ea4c89;
+                border: none;
+                margin-right: 0.5rem;
+            }
+            .sub{
+                display: none;
+                overflow-x: auto;
+                overflow-y: hidden;
+            }
+             #shots:checked~.subtexts .shots-sub{
+                display: block;
+             }
+             #designers:checked~.subtexts .designers-sub{
+                display: block;
+             } 
+             #services:checked~.subtexts .services-sub{
+                display: block;
+             }
+             .hiring {
+                position: relative;
+                width: auto;
+                height: 7vh;
+            }
+            .hiring-badge {
+                position: absolute;
+                top: -8px;
+                right: -8px;
+                font-size: 10px;
+                background-color: #ea4c89;
+                padding: 4px
+            }
+
+
+
+
+
+
+@media (max-width: 767px) {
+    body{
+        max-width: 100%;
+        overflow-x: hidden;
+        margin-left: 0;
+        padding: 0;
+    }
+    .hero-section{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .card-full{
+        margin-left: 0;
+        margin-right: 0;
+    }
+    
+    .dropdown-item {
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+    .dropdown-menu{
+        width: 90vw;
+        max-width: none;
+        position: static;
+        box-shadow: none;
+        border: none;
+    }
+    .card-img-top{
+        width: 18.5rem;
+        justify-content: center;
+        padding-right: 2rem;
+    }
+    .card-down span {
+    /* padding-left: 2rem; */
+    }
+    .small-div{
+        flex-wrap: wrap;
+    }
+    .pop{
+        width: 16vw;
+    }
+    .dribble{
+        gap: 10px;
+        justify-content: center;
+        padding: 0.5rem 0;
+    }
+    .dribble a, .dribble span{
+        font-size: 0.85rem;
+        padding: 0;
+    }
+    .social{
+        justify-content: center;
+
+    }
+    .dribble img{
+        justify-content: center;
+        
+    }
+    .new-div{
+        margin-left: 3rem;
+        justify-content: center;
+    }
+
+    
+}
+@media (max-width: 991px) {
+    .dribble{
+        margin-left: 1rem;
+        margin-right: 1rem;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .dribble a, .dribble span{
+        font-size: 0.85rem;
+    }
+    .last{
+        justify-content: center;
+    }
+}
